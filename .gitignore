@@ -1,24 +1,6 @@
-# Python cache
 __pycache__/
 *.pyc
 *.pyo
-*.pyd
-
-# Local operational logs (Don't leak your private telemetry)
-logs/*.log
-logs/archive/*.log
-
-# Active environment & local database
-*.db
-*.sqlite3
+*.log
+logs/
 .env
-venv/
-.storage
-
-# Source backups
-*.tar.gz
-*.zip
-
-# System specific files
-.DS_Store
-Thumbs.db
